@@ -1,0 +1,18 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# pytest / allure 运行产物(每次跑都会重新生成,不入库)
+.pytest_cache/
+allure-results/
+allure-report/
+
+# IDE
+.idea/
+.vscode/
+
+# 虚拟环境
+venv/
+.venv/
+env/
